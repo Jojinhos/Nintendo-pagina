@@ -3,18 +3,49 @@
         "id" : 1,
         "titulo" : "The Legend of Zelda Breath of the Wild",
         "precio" : 49.99,
-        "imagen" : "/Media/zelda.jpg"
+        "imagen" : "/Media/zelda.jpg",
+        "categoria" : "juegos"
     },
     {
         "id" : 2,
         "titulo" : "Super Mario Sunshine",
         "precio" : 39.99 ,
-        "imagen" : "/Media/mario.jpg"
-    }
+        "imagen" : "/Media/mario.jpg",
+        "categoria" : "juegos"
+    },
     {
         "id" : 3,
+        "titulo" : "The Legend of Zelda Ocarina Of Time",
+        "precio" : 60.99 ,
+        "imagen" : "/Media/mario.jpg",
+        "categoria" : "juegos"
+    },
+    {
+        "id" : 4,
+        "titulo" : "Deltarune capter 4",
+        "precio" : 60.99 ,
+        "imagen" : "/Media/mario.jpg",
+        "categoria" : "juegos"
+    },
+    {
+        "id" : 5,
+        "titulo" : "Mario Kart world",
+        "precio" : 60.99 ,
+        "imagen" : "/Media/mario.jpg",
+        "categoria" : "juegos"
+    },
+    {
+        "id" : 6,
+        "titulo" : "67",
+        "precio" : 67.67 ,
+        "imagen" : "/Media/mario.jpg",
+        "categoria" : "juegos"
+    },
+    {
+        "id" : 10,
         "titulo" : "Nintendo Switch",
         "precio" : 469.99 ,
-        "imagen" : "/Media/NS2.jpg"
+        "imagen" : "/Media/NS2.jpg",
+        "categoria" : "consola"
     }
 ]

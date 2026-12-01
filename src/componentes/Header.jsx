@@ -11,9 +11,9 @@ function Header() {
             </header>
             <div class="area-optn">
                 <ul class="lista">
-                    <a href="/paginas/Zelda"><li>The Legend of Zelda Breath of the Wild</li></a>
+                    <a href="/paginas/Juegos"><li>Juegos</li></a>
                     <a href="/paginas/SuperMarioSunshine"><li>Super Mario Sunshine</li></a>
-                    <a href="/paginas/NintendoSwitch2"><li>Nintendo switch 2</li></a>
+                    <a href="/paginas/Contacto"><li>Contacto</li></a>
                 </ul>
             </div>
         </>
