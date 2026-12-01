@@ -1,0 +1,20 @@
+[
+    {
+        "id" : 1,
+        "titulo" : "The Legend of Zelda Breath of the Wild",
+        "precio" : 49.99,
+        "imagen" : "/Media/zelda.jpg"
+    },
+    {
+        "id" : 2,
+        "titulo" : "Super Mario Sunshine",
+        "precio" : 39.99 ,
+        "imagen" : "/Media/mario.jpg"
+    }
+    {
+        "id" : 3,
+        "titulo" : "Nintendo Switch",
+        "precio" : 469.99 ,
+        "imagen" : "/Media/NS2.jpg"
+    }
+]

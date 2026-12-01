@@ -18,7 +18,7 @@ function App() {
         <Routes>
           <Route path="/paginas/Zelda" element={<Zelda/>}/>
           <Route path="/paginas/SuperMarioSunshine" element={<SuperMarioSunshine/>}/>
-          <Route path="/" element={<NintendoSwitch2/>}/>
+          <Route path="/paginas/NintendoSwitch2" element={<NintendoSwitch2/>}/>
         </Routes>
       </BrowserRouter>
     </>

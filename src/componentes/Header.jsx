@@ -13,7 +13,7 @@ function Header() {
                 <ul class="lista">
                     <a href="/paginas/Zelda"><li>The Legend of Zelda Breath of the Wild</li></a>
                     <a href="/paginas/SuperMarioSunshine"><li>Super Mario Sunshine</li></a>
-                    <a href=""><li>Nintendo switch 2</li></a>
+                    <a href="/paginas/NintendoSwitch2"><li>Nintendo switch 2</li></a>
                 </ul>
             </div>
         </>
