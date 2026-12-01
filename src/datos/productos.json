@@ -3,7 +3,7 @@
         "id" : 1,
         "titulo" : "The Legend of Zelda Breath of the Wild",
         "precio" : 49.99,
-        "imagen" : "/Media/zelda.jpg",
+        "imagen" : "/Media/botw.jpg",
         "categoria" : "juegos"
     },
     {
@@ -17,7 +17,7 @@
         "id" : 3,
         "titulo" : "The Legend of Zelda Ocarina Of Time",
         "precio" : 60.99 ,
-        "imagen" : "/Media/mario.jpg",
+        "imagen" : "../Media/botw.jpg",
         "categoria" : "juegos"
     },
     {

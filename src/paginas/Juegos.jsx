@@ -11,7 +11,9 @@ function Juegos () {
             {/* Area de producto hacer memoria 🧠🧠*/}
             {games.map(game =>(
             <div class="juego-area" key={game.id}> 
-                <img class="img-juego" src=""></img>
+                <img class="img-juego" 
+                    src={game.imagen} />
+                
                 <h4>{game.titulo}</h4>
                 <p>{game.precio}</p>
             </div>
