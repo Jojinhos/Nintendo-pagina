@@ -4,15 +4,15 @@ import Header from './componentes/Header'
 
 
 
-import SuperMarioSunshine from './paginas/Admin'
+import Admin from './paginas/Admin'
 import Juegos from './paginas/Juegos'
 import Contacto from './paginas/Contacto'
 
 import './App.css'
-import Admin from './paginas/Admin'
+
 
 function App() {
-  const [count, setCount] = useState(0)
+ 
 
   return (
     <>
