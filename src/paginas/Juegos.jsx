@@ -13,9 +13,10 @@ function Juegos () {
             <div class="juego-area" key={game.id}> 
                 <img class="img-juego" 
                     src={game.imagen} />
-                
-                <h4>{game.titulo}</h4>
-                <p>{game.precio}</p>
+                <div class="area-texto">
+                    <h4 class="titulo-juego">{game.titulo}</h4>
+                    <p class="precio-juego">{game.precio} €</p>
+                </div>
             </div>
             ))}
             

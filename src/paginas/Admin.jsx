@@ -1,8 +1,8 @@
-function SuperMarioSunshine () {
+function Admin () {
     return (
         <>
             <h1>Super Mario Sunshine</h1>
         </>
     )
 }
-export default SuperMarioSunshine;
+export default Admin;

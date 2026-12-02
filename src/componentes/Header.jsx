@@ -12,7 +12,7 @@ function Header() {
             <div class="area-optn">
                 <ul class="lista">
                     <a href="/paginas/Juegos"><li>Juegos</li></a>
-                    <a href="/paginas/SuperMarioSunshine"><li>Super Mario Sunshine</li></a>
+                    <a href="/paginas/Admin"><li>Admin</li></a>
                     <a href="/paginas/Contacto"><li>Contacto</li></a>
                 </ul>
             </div>

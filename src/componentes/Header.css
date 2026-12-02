@@ -36,6 +36,10 @@ header{
 
 }
 .lista li{
+    width: 32em;
+    text-align: center;
+    justify-content: center;
+    
     height: 30px;
     padding: 0;
     color:white;

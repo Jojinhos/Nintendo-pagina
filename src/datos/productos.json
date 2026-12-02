@@ -8,30 +8,30 @@
     },
     {
         "id" : 2,
-        "titulo" : "Super Mario Sunshine",
+        "titulo" : "Undertale",
         "precio" : 39.99 ,
-        "imagen" : "/Media/mario.jpg",
+        "imagen" : "/Media/undertale.jpg",
         "categoria" : "juegos"
     },
     {
         "id" : 3,
         "titulo" : "The Legend of Zelda Ocarina Of Time",
         "precio" : 60.99 ,
-        "imagen" : "../Media/botw.jpg",
+        "imagen" : "/Media/oot.jpg",
         "categoria" : "juegos"
     },
     {
         "id" : 4,
-        "titulo" : "Deltarune capter 4",
+        "titulo" : "Cyberpunk2077",
         "precio" : 60.99 ,
-        "imagen" : "/Media/mario.jpg",
+        "imagen" : "/Media/cp2027.jpg",
         "categoria" : "juegos"
     },
     {
         "id" : 5,
         "titulo" : "Mario Kart world",
         "precio" : 60.99 ,
-        "imagen" : "/Media/mario.jpg",
+        "imagen" : "/Media/mkw.jpg",
         "categoria" : "juegos"
     },
     {

@@ -4,11 +4,12 @@ import Header from './componentes/Header'
 
 
 
-import SuperMarioSunshine from './paginas/SuperMarioShunshine'
+import SuperMarioSunshine from './paginas/Admin'
 import Juegos from './paginas/Juegos'
 import Contacto from './paginas/Contacto'
 
 import './App.css'
+import Admin from './paginas/Admin'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -20,7 +21,7 @@ function App() {
         <div class="area-todo">
         <Routes>
           <Route path="/paginas/Juegos" element={<Juegos/>}/>
-          <Route path="/paginas/SuperMarioSunshine" element={<SuperMarioSunshine/>}/>
+          <Route path="/paginas/Admin" element={<Admin/>}/>
           <Route path="/paginas/Contacto" element={<Contacto/>}/>
           
         </Routes>

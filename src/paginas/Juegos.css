@@ -13,19 +13,33 @@
  LO DE ABAJO, ya dire donde termina
 */
 .juego-area {
-    border-radius: 20px;
-    width:15em;
+    border-radius: 10px;
+    width:19em;
     box-shadow: 2px 6px 9px -2px #545454;
     transition: transform 0.2s ease-in-out;
 }
 .img-juego{
     width:100%;
     height: 166px;
-    border:1px solid black;
-    border-top-left-radius: 20px;
-    border-top-right-radius: 20px;
+    object-fit:fill;
     
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;  
 }
+.area-texto{
+    padding: 5px;
+    margin: 0;
+}
+.titulo-juego{
+    height: 60px;
+    margin: 2px;
+}
+.precio-juego{
+    margin: 4px;
+    padding-left:10px ;
+    font-size: 23px;
+}
+
 .juego-area:hover{
     transform:scale(1.1);
 }
