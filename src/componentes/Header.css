@@ -12,6 +12,12 @@ header{
 .titulo, .buscador, .login {
     margin:0;
 }
+.titulo{
+    color:white;
+}
+a{
+    text-decoration: none;
+}
 .buscador{
     width: 20em;
     height: 35px;
