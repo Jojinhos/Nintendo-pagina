@@ -6,16 +6,10 @@ function Header() {
             <header>
                 <h1 class="titulo">Nintendo</h1>
                 <input class="buscador" type="text"></input>
-                <button class="login">Loggin</button>
+                <a href="/login"><button class="login"  >Loggin</button></a>
                 
             </header>
-            <div class="area-optn">
-                <ul class="lista">
-                    <a href="/paginas/Juegos"><li>Juegos</li></a>
-                    <a href="/paginas/Admin"><li>Admin</li></a>
-                    <a href="/paginas/Contacto"><li>Contacto</li></a>
-                </ul>
-            </div>
+            
         </>
     )
 }

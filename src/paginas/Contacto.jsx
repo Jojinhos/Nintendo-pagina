@@ -1,7 +1,10 @@
+import Menu from "../componentes/Menu";
+
 function Contacto (){
     return (
         <>
-        <h1>Contacto</h1>
+            <Menu/>
+            <h1>Contacto</h1>
         </>
     )
 }
